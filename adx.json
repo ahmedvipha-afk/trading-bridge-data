@@ -1,9 +1,9 @@
 {
- "timestamp": "2026-11-30T05:55:01Z",
- "uae_time": "2026-11-30 09:55",
+ "timestamp": "2026-11-30T06:10:01Z",
+ "uae_time": "2026-11-30 10:10",
  "exchange": "ADX",
  "source": "tradingview scanner (may be delayed)",
- "count": 116,
+ "count": 115,
  "data": [
   {
    "symbol": "ADX:2POINTZERO",
@@ -346,24 +346,6 @@
    "EMA200": 2.218262734048618,
    "market_cap_basic": null,
    "sector": "Miscellaneous"
-  },
-  {
-   "symbol": "ADX:ALAIN",
-   "name": "ALAIN",
-   "description": "Al Ain Alahlia Insurance Co.",
-   "close": 38.52,
-   "change": 14.98507462686568,
-   "change_abs": 5.020000000000003,
-   "open": 38.52,
-   "high": 38.52,
-   "low": 38.52,
-   "volume": 1000,
-   "RSI": 66.95352937226204,
-   "SMA20": 31.836000000000002,
-   "SMA50": 31.41440002,
-   "EMA200": 32.81161568745695,
-   "market_cap_basic": 577800007,
-   "sector": "Finance"
   },
   {
    "symbol": "ADX:ALDAR",
