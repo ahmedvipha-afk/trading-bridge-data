@@ -1,9 +1,9 @@
 {
- "timestamp": "2026-12-07T05:55:01Z",
- "uae_time": "2026-12-07 09:55",
+ "timestamp": "2026-12-07T06:10:01Z",
+ "uae_time": "2026-12-07 10:10",
  "exchange": "ADX",
  "source": "tradingview scanner (may be delayed)",
- "count": 117,
+ "count": 112,
  "data": [
   {
    "symbol": "ADX:2POINTZERO",
@@ -708,24 +708,6 @@
    "sector": "Consumer Services"
   },
   {
-   "symbol": "ADX:EIC",
-   "name": "EIC",
-   "description": "Emirates Insurance Co.",
-   "close": 7.05,
-   "change": 0,
-   "change_abs": 0,
-   "open": 7.06,
-   "high": 7.06,
-   "low": 7.05,
-   "volume": 207269,
-   "RSI": 40.494628080713554,
-   "SMA20": 7.770999999999999,
-   "SMA50": 7.409199999999999,
-   "EMA200": 7.26957142072783,
-   "market_cap_basic": 1057500029,
-   "sector": "Finance"
-  },
-  {
    "symbol": "ADX:EMOBILITY",
    "name": "EMOBILITY",
    "description": "Emirates Mobility Company",
@@ -796,24 +778,6 @@
    "EMA200": 0.5481451513794394,
    "market_cap_basic": 1663463965,
    "sector": "Finance"
-  },
-  {
-   "symbol": "ADX:ETHE",
-   "name": "ETHE",
-   "description": "Grayscale Ethereum Staking ETF",
-   "close": null,
-   "change": null,
-   "change_abs": null,
-   "open": null,
-   "high": null,
-   "low": null,
-   "volume": null,
-   "RSI": null,
-   "SMA20": null,
-   "SMA50": null,
-   "EMA200": null,
-   "market_cap_basic": null,
-   "sector": null
   },
   {
    "symbol": "ADX:ETISALAT",
@@ -922,24 +886,6 @@
    "EMA200": 1.465372030488559,
    "market_cap_basic": 389199996,
    "sector": "Distribution Services"
-  },
-  {
-   "symbol": "ADX:GBTC",
-   "name": "GBTC",
-   "description": "Grayscale Bitcoin Trust ETF",
-   "close": null,
-   "change": null,
-   "change_abs": null,
-   "open": null,
-   "high": null,
-   "low": null,
-   "volume": null,
-   "RSI": null,
-   "SMA20": null,
-   "SMA50": null,
-   "EMA200": null,
-   "market_cap_basic": null,
-   "sector": null
   },
   {
    "symbol": "ADX:GCCDIV",
@@ -1788,24 +1734,6 @@
    "sector": "Process Industries"
   },
   {
-   "symbol": "ADX:ROBOTS",
-   "name": "ROBOTS",
-   "description": "LUNATE UCITS ICAV",
-   "close": null,
-   "change": null,
-   "change_abs": null,
-   "open": null,
-   "high": null,
-   "low": null,
-   "volume": null,
-   "RSI": null,
-   "SMA20": null,
-   "SMA50": null,
-   "EMA200": null,
-   "market_cap_basic": null,
-   "sector": null
-  },
-  {
    "symbol": "ADX:RPM",
    "name": "RPM",
    "description": "Response Plus Holding PrJSC",
@@ -2020,24 +1948,6 @@
    "EMA200": 5.877295364723586,
    "market_cap_basic": null,
    "sector": "Miscellaneous"
-  },
-  {
-   "symbol": "ADX:UNION",
-   "name": "UNION",
-   "description": "Union Insurance Company",
-   "close": 1.32,
-   "change": 0,
-   "change_abs": 0,
-   "open": 1.32,
-   "high": 1.32,
-   "low": 1.32,
-   "volume": 15980,
-   "RSI": 52.88768167812874,
-   "SMA20": 1.3355000000000001,
-   "SMA50": 1.2497744,
-   "EMA200": 1.0030585320591474,
-   "market_cap_basic": 329999983,
-   "sector": "Finance"
   },
   {
    "symbol": "ADX:USGRWTH",
