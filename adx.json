@@ -1,6 +1,6 @@
 {
- "timestamp": "2026-12-07T11:25:01Z",
- "uae_time": "2026-12-07 15:25",
+ "timestamp": "2026-12-08T05:55:01Z",
+ "uae_time": "2026-12-08 09:55",
  "exchange": "ADX",
  "source": "tradingview scanner (may be delayed)",
  "count": 114,
@@ -236,7 +236,7 @@
    "SMA20": 7.382,
    "SMA50": 7.2496,
    "EMA200": 6.528430534568,
-   "market_cap_basic": 62739268332,
+   "market_cap_basic": 63479121057,
    "sector": "Transportation"
   },
   {
@@ -434,7 +434,7 @@
    "SMA20": 2.638,
    "SMA50": 2.5066,
    "EMA200": 2.2568879047621984,
-   "market_cap_basic": 22255216592.826744,
+   "market_cap_basic": 22252670567.303825,
    "sector": "Consumer Services"
   },
   {
@@ -452,7 +452,7 @@
    "SMA20": 0.9234500000000001,
    "SMA50": 0.9714,
    "EMA200": 1.3585967237536796,
-   "market_cap_basic": 2636793852,
+   "market_cap_basic": 2587043069,
    "sector": "Finance"
   },
   {
@@ -604,16 +604,16 @@
    "name": "CHADX15",
    "description": "Lunate FTSE ADX 15 ETF",
    "close": 3.81,
-   "change": 0.5277044854881272,
-   "change_abs": 0.020000000000000018,
+   "change": 0.7936507936508002,
+   "change_abs": 0.03000000000000025,
    "open": 3.81,
    "high": 3.81,
    "low": 3.81,
    "volume": 78,
-   "RSI": 69.88843770701655,
-   "SMA20": 3.6630000000000003,
-   "SMA50": 3.6818,
-   "EMA200": 3.658540961759275,
+   "RSI": 69.75134454499766,
+   "SMA20": 3.6525,
+   "SMA50": 3.681,
+   "EMA200": 3.6572177653450453,
    "market_cap_basic": null,
    "sector": "Miscellaneous"
   },
@@ -956,7 +956,7 @@
    "SMA20": 1.6095,
    "SMA50": 1.7374,
    "EMA200": 1.852459361161914,
-   "market_cap_basic": 6665171572.385507,
+   "market_cap_basic": 6782618191.215096,
    "sector": "Finance"
   },
   {
@@ -992,7 +992,7 @@
    "SMA20": 2.3125,
    "SMA50": 2.3074,
    "EMA200": 2.2564888126796303,
-   "market_cap_basic": 1663420488,
+   "market_cap_basic": 1656431166,
    "sector": "Health Services"
   },
   {
@@ -1294,9 +1294,9 @@
    "high": 95.75,
    "low": 95.65,
    "volume": 37,
-   "RSI": 59.96710022599738,
-   "SMA20": 95.3275,
-   "SMA50": 95.01799999999999,
+   "RSI": 60.30365585858931,
+   "SMA20": 95.29249999999999,
+   "SMA50": 94.995,
    "EMA200": null,
    "market_cap_basic": null,
    "sector": "Miscellaneous"
@@ -1312,10 +1312,10 @@
    "high": 3.92,
    "low": 3.92,
    "volume": 3000,
-   "RSI": 51.14005285910394,
-   "SMA20": 3.8850000000000002,
-   "SMA50": 3.9574000000000003,
-   "EMA200": 3.891393834502832,
+   "RSI": 50.75297573346702,
+   "SMA20": 3.8890000000000002,
+   "SMA50": 3.9588,
+   "EMA200": 3.8916038477899173,
    "market_cap_basic": null,
    "sector": "Miscellaneous"
   },
@@ -1370,7 +1370,7 @@
    "SMA20": 1.0404,
    "SMA50": 1.0183200000000001,
    "EMA200": 1.0527570440090772,
-   "market_cap_basic": 2386873882,
+   "market_cap_basic": 2409181092,
    "sector": "Finance"
   },
   {
@@ -1442,7 +1442,7 @@
    "SMA20": 2.8815,
    "SMA50": 2.8931999999999998,
    "EMA200": 2.791867895826972,
-   "market_cap_basic": 5880000114,
+   "market_cap_basic": 5800000191,
    "sector": "Finance"
   },
   {
@@ -1532,7 +1532,7 @@
    "SMA20": 13.1,
    "SMA50": 13.228399999999999,
    "EMA200": 11.588549181010006,
-   "market_cap_basic": 43631330319.08365,
+   "market_cap_basic": 43634540511.506775,
    "sector": "Communications"
   },
   {
@@ -1676,7 +1676,7 @@
    "SMA20": 10.0765,
    "SMA50": 10.0244,
    "EMA200": 9.297309405965523,
-   "market_cap_basic": 20718393804,
+   "market_cap_basic": 21040232618,
    "sector": "Finance"
   },
   {
@@ -1982,7 +1982,7 @@
    "SMA20": 1.3370000000000002,
    "SMA50": 1.2566144,
    "EMA200": 1.0070081984068175,
-   "market_cap_basic": 329999983,
+   "market_cap_basic": 349999994,
    "sector": "Finance"
   },
   {
