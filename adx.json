@@ -1,9 +1,9 @@
 {
- "timestamp": "2026-12-08T05:55:01Z",
- "uae_time": "2026-12-08 09:55",
+ "timestamp": "2026-12-08T06:10:01Z",
+ "uae_time": "2026-12-08 10:10",
  "exchange": "ADX",
  "source": "tradingview scanner (may be delayed)",
- "count": 114,
+ "count": 115,
  "data": [
   {
    "symbol": "ADX:2POINTZERO",
@@ -1750,6 +1750,24 @@
    "EMA200": 2.124613003251558,
    "market_cap_basic": 181526410,
    "sector": "Process Industries"
+  },
+  {
+   "symbol": "ADX:ROBOTS",
+   "name": "ROBOTS",
+   "description": "Boreas VettaFi Humanoid Robots UCITS ETF AED",
+   "close": null,
+   "change": null,
+   "change_abs": null,
+   "open": null,
+   "high": null,
+   "low": null,
+   "volume": null,
+   "RSI": null,
+   "SMA20": null,
+   "SMA50": null,
+   "EMA200": null,
+   "market_cap_basic": null,
+   "sector": null
   },
   {
    "symbol": "ADX:RPM",
