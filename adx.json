@@ -1,6 +1,6 @@
 {
- "timestamp": "2026-12-11T11:25:01Z",
- "uae_time": "2026-12-11 15:25",
+ "timestamp": "2026-12-14T05:55:02Z",
+ "uae_time": "2026-12-14 09:55",
  "exchange": "ADX",
  "source": "tradingview scanner (may be delayed)",
  "count": 118,
@@ -452,7 +452,7 @@
    "SMA20": 2.6665,
    "SMA50": 2.5340000000000003,
    "EMA200": 2.2737672175190493,
-   "market_cap_basic": 22414976334.11187,
+   "market_cap_basic": 22416662114.30471,
    "sector": "Consumer Services"
   },
   {
@@ -1010,7 +1010,7 @@
    "SMA20": 1.6164999999999998,
    "SMA50": 1.7166,
    "EMA200": 1.8443263380346038,
-   "market_cap_basic": 6961425314.553948,
+   "market_cap_basic": 6962506885.822756,
    "sector": "Finance"
   },
   {
@@ -1604,7 +1604,7 @@
    "SMA20": 13.127,
    "SMA50": 13.199200000000001,
    "EMA200": 11.542134583902147,
-   "market_cap_basic": 44319762409.231834,
+   "market_cap_basic": 44313300153.93211,
    "sector": "Communications"
   },
   {
