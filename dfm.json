@@ -1,6 +1,6 @@
 {
- "timestamp": "2026-12-15T11:25:02Z",
- "uae_time": "2026-12-15 15:25",
+ "timestamp": "2026-12-16T05:55:01Z",
+ "uae_time": "2026-12-16 09:55",
  "exchange": "DFM",
  "source": "tradingview scanner (may be delayed)",
  "count": 65,
@@ -20,7 +20,7 @@
    "SMA20": 5.2035,
    "SMA50": 4.9922,
    "EMA200": 4.900914826033719,
-   "market_cap_basic": 24920179755,
+   "market_cap_basic": 25573517159,
    "sector": "Transportation"
   },
   {
@@ -38,7 +38,7 @@
    "SMA20": 1.417,
    "SMA50": 1.3979,
    "EMA200": 1.416723693833487,
-   "market_cap_basic": 3976273390,
+   "market_cap_basic": 4071594919,
    "sector": "Finance"
   },
   {
@@ -56,7 +56,7 @@
    "SMA20": 0.946,
    "SMA50": 0.94072,
    "EMA200": 0.9543897813707927,
-   "market_cap_basic": 7118679256,
+   "market_cap_basic": 7141159454,
    "sector": "Commercial Services"
   },
   {
@@ -74,7 +74,7 @@
    "SMA20": 1.371,
    "SMA50": 1.2943,
    "EMA200": 1.3744530705319147,
-   "market_cap_basic": 7174999714,
+   "market_cap_basic": 7400000095,
    "sector": "Consumer Durables"
   },
   {
@@ -92,7 +92,7 @@
    "SMA20": 0.27085000000000004,
    "SMA50": 0.27482,
    "EMA200": 0.28426575939720283,
-   "market_cap_basic": 166799998,
+   "market_cap_basic": 164399993,
    "sector": "Consumer Services"
   },
   {
@@ -110,7 +110,7 @@
    "SMA20": 2.2794999999999996,
    "SMA50": 1.9751999999999998,
    "EMA200": 1.6924743601153698,
-   "market_cap_basic": 1195518890,
+   "market_cap_basic": 1200716793,
    "sector": "Finance"
   },
   {
@@ -128,7 +128,7 @@
    "SMA20": 0.5077,
    "SMA50": 0.50256,
    "EMA200": 0.5340208242480938,
-   "market_cap_basic": 62577897,
+   "market_cap_basic": 62092804,
    "sector": "Finance"
   },
   {
@@ -146,7 +146,7 @@
    "SMA20": 0.5773499999999999,
    "SMA50": 0.5888599999999999,
    "EMA200": 0.4788282432878388,
-   "market_cap_basic": 132063745.00000001,
+   "market_cap_basic": 130934996.00000001,
    "sector": "Finance"
   },
   {
@@ -164,7 +164,7 @@
    "SMA20": 1.60575,
    "SMA50": 1.5815000000000001,
    "EMA200": 1.4361175588911708,
-   "market_cap_basic": 4007805346,
+   "market_cap_basic": 4045145111,
    "sector": "Finance"
   },
   {
@@ -182,7 +182,7 @@
    "SMA20": 1.083,
    "SMA50": 1.0642,
    "EMA200": 1.0777057596269928,
-   "market_cap_basic": 743287177,
+   "market_cap_basic": 781854013,
    "sector": "Finance"
   },
   {
@@ -200,7 +200,7 @@
    "SMA20": 1.326,
    "SMA50": 1.2246000000000001,
    "EMA200": 1.3185368940505626,
-   "market_cap_basic": 2107499957,
+   "market_cap_basic": 2077499985.9999998,
    "sector": "Finance"
   },
   {
@@ -218,7 +218,7 @@
    "SMA20": 1.7879999999999998,
    "SMA50": 1.7530000000000001,
    "EMA200": 1.8424502019726576,
-   "market_cap_basic": 2642700554,
+   "market_cap_basic": 2635379886,
    "sector": "Transportation"
   },
   {
@@ -236,7 +236,7 @@
    "SMA20": 1.0721,
    "SMA50": 1.02768,
    "EMA200": 1.0227521441338212,
-   "market_cap_basic": 515199729.00000006,
+   "market_cap_basic": 522099719.00000006,
    "sector": "Finance"
   },
   {
@@ -254,7 +254,7 @@
    "SMA20": 9.818999999999999,
    "SMA50": 9.728200000000001,
    "EMA200": 9.550828522119653,
-   "market_cap_basic": 29344436095,
+   "market_cap_basic": 30329549193,
    "sector": "Finance"
   },
   {
@@ -308,7 +308,7 @@
    "SMA20": 2.907,
    "SMA50": 2.7845999999999997,
    "EMA200": 2.767433272866816,
-   "market_cap_basic": 150000000000,
+   "market_cap_basic": 151499998569,
    "sector": "Utilities"
   },
   {
@@ -326,7 +326,7 @@
    "SMA20": 0.82005,
    "SMA50": 0.7610399999999999,
    "EMA200": 0.8087595272799871,
-   "market_cap_basic": 3850736893,
+   "market_cap_basic": 3960132724,
    "sector": "Finance"
   },
   {
@@ -344,7 +344,7 @@
    "SMA20": 1.4545,
    "SMA50": 1.3693,
    "EMA200": 1.436858481069298,
-   "market_cap_basic": 12353454729,
+   "market_cap_basic": 12473390109,
    "sector": "Finance"
   },
   {
@@ -362,7 +362,7 @@
    "SMA20": 9.216,
    "SMA50": 8.0014,
    "EMA200": 7.934031384795357,
-   "market_cap_basic": 72198835636,
+   "market_cap_basic": 74439243029,
    "sector": "Finance"
   },
   {
@@ -380,7 +380,7 @@
    "SMA20": 4.000500000000001,
    "SMA50": 3.8286000000000002,
    "EMA200": 3.7205804450100866,
-   "market_cap_basic": 17815962079,
+   "market_cap_basic": 17901002389,
    "sector": "Non-Energy Minerals"
   },
   {
@@ -416,7 +416,7 @@
    "SMA20": 1.18125,
    "SMA50": null,
    "EMA200": null,
-   "market_cap_basic": 10671745624,
+   "market_cap_basic": 10541602511,
    "sector": "Miscellaneous"
   },
   {
@@ -434,7 +434,7 @@
    "SMA20": 3.6414999999999997,
    "SMA50": 3.5084,
    "EMA200": 3.3730583731499277,
-   "market_cap_basic": 456225006,
+   "market_cap_basic": 453915008,
    "sector": "Finance"
   },
   {
@@ -452,7 +452,7 @@
    "SMA20": 26.889,
    "SMA50": 28.7416,
    "EMA200": 27.243642294073116,
-   "market_cap_basic": 2251800041,
+   "market_cap_basic": 2431800041,
    "sector": "Consumer Non-Durables"
   },
   {
@@ -470,7 +470,7 @@
    "SMA20": 0.2521,
    "SMA50": 0.26028,
    "EMA200": 0.2568862844654038,
-   "market_cap_basic": 727619424,
+   "market_cap_basic": 721890126,
    "sector": "Industrial Services"
   },
   {
@@ -488,7 +488,7 @@
    "SMA20": 2.379,
    "SMA50": 2.262,
    "EMA200": 2.2971859552724165,
-   "market_cap_basic": 6125000119,
+   "market_cap_basic": 6349999905,
    "sector": "Transportation"
   },
   {
@@ -506,7 +506,7 @@
    "SMA20": 14.283000000000001,
    "SMA50": 13.1548,
    "EMA200": 11.959835502167962,
-   "market_cap_basic": 69716091134,
+   "market_cap_basic": 72979784493,
    "sector": "Communications"
   },
   {
@@ -524,7 +524,7 @@
    "SMA20": 1.3005,
    "SMA50": 1.2809,
    "EMA200": 1.2670670930148036,
-   "market_cap_basic": 17290000558,
+   "market_cap_basic": 17420000434,
    "sector": "Finance"
   },
   {
@@ -542,7 +542,7 @@
    "SMA20": 52.448,
    "SMA50": 52.0058,
    "EMA200": 58.50844215238645,
-   "market_cap_basic": 640000000,
+   "market_cap_basic": 735999985,
    "sector": "Finance"
   },
   {
@@ -560,7 +560,7 @@
    "SMA20": 0.3905,
    "SMA50": 0.38362,
    "EMA200": 0.3989073531295996,
-   "market_cap_basic": 115664804.72135368,
+   "market_cap_basic": 120119963.94805574,
    "sector": "Finance"
   },
   {
@@ -578,7 +578,7 @@
    "SMA20": 13.456,
    "SMA50": 12.427200000000001,
    "EMA200": 12.351038006115672,
-   "market_cap_basic": 125686749626,
+   "market_cap_basic": 131697080613,
    "sector": "Finance"
   },
   {
@@ -596,7 +596,7 @@
    "SMA20": 14.755,
    "SMA50": 13.8308,
    "EMA200": 13.996198178471941,
-   "market_cap_basic": 59759998322,
+   "market_cap_basic": 58720001221,
    "sector": "Finance"
   },
   {
@@ -614,7 +614,7 @@
    "SMA20": 36.298,
    "SMA50": 33.3144,
    "EMA200": 31.148932267352595,
-   "market_cap_basic": 236367109274,
+   "market_cap_basic": 240030748047,
    "sector": "Finance"
   },
   {
@@ -632,7 +632,7 @@
    "SMA20": 1.638,
    "SMA50": 1.5784,
    "EMA200": 1.5998480284509418,
-   "market_cap_basic": 16600000858,
+   "market_cap_basic": 17000000477.000002,
    "sector": "Utilities"
   },
   {
@@ -650,7 +650,7 @@
    "SMA20": 1.61375,
    "SMA50": 1.6656,
    "EMA200": 1.9689391261755285,
-   "market_cap_basic": 505396256,
+   "market_cap_basic": 534184700,
    "sector": "Consumer Non-Durables"
   },
   {
@@ -668,7 +668,7 @@
    "SMA20": 2.648,
    "SMA50": 2.7276,
    "EMA200": 3.0956806932001504,
-   "market_cap_basic": 8446368462,
+   "market_cap_basic": 8312829164.999999,
    "sector": "Transportation"
   },
   {
@@ -686,7 +686,7 @@
    "SMA20": 1.5782500000000002,
    "SMA50": 1.6199000000000001,
    "EMA200": 1.8188112571334791,
-   "market_cap_basic": 6952910124.046349,
+   "market_cap_basic": 7083594290.549239,
    "sector": "Finance"
   },
   {
@@ -704,7 +704,7 @@
    "SMA20": 5.95,
    "SMA50": 5.9264,
    "EMA200": 5.462301943510122,
-   "market_cap_basic": 2852710762.3799887,
+   "market_cap_basic": 2844324584.8048406,
    "sector": "Finance"
   },
   {
@@ -722,7 +722,7 @@
    "SMA20": 0.19495,
    "SMA50": 0.19414,
    "EMA200": 0.19875548994172468,
-   "market_cap_basic": 576211611,
+   "market_cap_basic": 567481114,
    "sector": "Finance"
   },
   {
@@ -740,7 +740,7 @@
    "SMA20": 315.275,
    "SMA50": 311.632,
    "EMA200": 285.91031234059864,
-   "market_cap_basic": 66201244812.00001,
+   "market_cap_basic": 66181182604,
    "sector": "Finance"
   },
   {
@@ -758,7 +758,7 @@
    "SMA20": 0.9186,
    "SMA50": 0.9004000000000001,
    "EMA200": 0.8806884095615333,
-   "market_cap_basic": 420683004.38293177,
+   "market_cap_basic": 419264505.9871978,
    "sector": "Finance"
   },
   {
@@ -776,7 +776,7 @@
    "SMA20": 1.796,
    "SMA50": 1.8094999999999999,
    "EMA200": 1.784441108259071,
-   "market_cap_basic": 4102220281.2194223,
+   "market_cap_basic": 4069822698.331677,
    "sector": "Transportation"
   },
   {
@@ -794,7 +794,7 @@
    "SMA20": 5.6945,
    "SMA50": 5.2276,
    "EMA200": 4.804769436975989,
-   "market_cap_basic": 2368079885,
+   "market_cap_basic": 2655119944,
    "sector": "Non-Energy Minerals"
   },
   {
@@ -812,7 +812,7 @@
    "SMA20": 5.943,
    "SMA50": 5.77,
    "EMA200": 5.798385101536476,
-   "market_cap_basic": 986398065,
+   "market_cap_basic": 983099078,
    "sector": "Finance"
   },
   {
@@ -830,7 +830,7 @@
    "SMA20": 2.2175000000000002,
    "SMA50": 2.2126,
    "EMA200": 2.0402929583934997,
-   "market_cap_basic": 408321516.632334,
+   "market_cap_basic": 405243656.5132619,
    "sector": "Process Industries"
   },
   {
@@ -866,7 +866,7 @@
    "SMA20": 6.669,
    "SMA50": 6.349399999999999,
    "EMA200": 5.95506883365206,
-   "market_cap_basic": 19919999599,
+   "market_cap_basic": 20250000000,
    "sector": "Consumer Services"
   },
   {
@@ -884,7 +884,7 @@
    "SMA20": 2.0564999999999998,
    "SMA50": 2.069,
    "EMA200": 2.064047756103587,
-   "market_cap_basic": 6711267313.119,
+   "market_cap_basic": 6806349536.796894,
    "sector": "Finance"
   },
   {
@@ -902,7 +902,7 @@
    "SMA20": 1.392,
    "SMA50": 1.4899,
    "EMA200": 1.1687675321211328,
-   "market_cap_basic": 1246366029,
+   "market_cap_basic": 1234066376,
    "sector": "Finance"
   },
   {
@@ -938,7 +938,7 @@
    "SMA20": 0.21610000000000001,
    "SMA50": 0.22572,
    "EMA200": 0.2240296045398517,
-   "market_cap_basic": 808644075,
+   "market_cap_basic": 823280142,
    "sector": "Finance"
   },
   {
@@ -956,7 +956,7 @@
    "SMA20": 1.2602499999999999,
    "SMA50": 1.2308,
    "EMA200": 1.2861476423247138,
-   "market_cap_basic": 4500000000,
+   "market_cap_basic": 4679999828,
    "sector": "Retail Trade"
   },
   {
@@ -992,7 +992,7 @@
    "SMA20": 1.3735,
    "SMA50": 1.3596000000000001,
    "EMA200": 1.3813896272850337,
-   "market_cap_basic": 206360005,
+   "market_cap_basic": 214829997,
    "sector": "Finance"
   },
   {
@@ -1010,7 +1010,7 @@
    "SMA20": 3.183,
    "SMA50": 3.1845999999999997,
    "EMA200": 3.3384781219791066,
-   "market_cap_basic": 3133427632,
+   "market_cap_basic": 3143312252,
    "sector": "Consumer Services"
   },
   {
@@ -1028,7 +1028,7 @@
    "SMA20": 2.5815,
    "SMA50": 2.4184,
    "EMA200": 2.5663919569113123,
-   "market_cap_basic": 8052116702,
+   "market_cap_basic": 8165927433,
    "sector": "Utilities"
   },
   {
@@ -1046,7 +1046,7 @@
    "SMA20": 1.71625,
    "SMA50": 1.744,
    "EMA200": 1.6748925303989175,
-   "market_cap_basic": 366534469,
+   "market_cap_basic": 376013825,
    "sector": "Finance"
   },
   {
@@ -1064,7 +1064,7 @@
    "SMA20": 1.185,
    "SMA50": 1.1397,
    "EMA200": 1.1129708724482774,
-   "market_cap_basic": 27247240075,
+   "market_cap_basic": 27596563345,
    "sector": "Transportation"
   },
   {
@@ -1082,7 +1082,7 @@
    "SMA20": 3.3810000000000002,
    "SMA50": 3.3006,
    "EMA200": 3.3495956524645347,
-   "market_cap_basic": 17000000477.000002,
+   "market_cap_basic": 17100000381.000002,
    "sector": "Finance"
   },
   {
@@ -1100,7 +1100,7 @@
    "SMA20": 10.545,
    "SMA50": 10.939200000000001,
    "EMA200": 11.948175044502618,
-   "market_cap_basic": 317019986,
+   "market_cap_basic": 313995003,
    "sector": "Consumer Non-Durables"
   },
   {
@@ -1136,7 +1136,7 @@
    "SMA20": 2.164,
    "SMA50": 2.127,
    "EMA200": 2.1662072176210323,
-   "market_cap_basic": 3822798550,
+   "market_cap_basic": 3857709918,
    "sector": "Retail Trade"
   },
   {
@@ -1154,7 +1154,7 @@
    "SMA20": 0.6444,
    "SMA50": 0.6032,
    "EMA200": 0.650276226504027,
-   "market_cap_basic": 2976940812,
+   "market_cap_basic": 3084179210,
    "sector": "Finance"
   },
   {
@@ -1172,7 +1172,7 @@
    "SMA20": 0.96745,
    "SMA50": 0.7946599999999999,
    "EMA200": 0.7189680272733907,
-   "market_cap_basic": 279667981,
+   "market_cap_basic": 312187512,
    "sector": "Finance"
   }
  ]
