@@ -1,9 +1,9 @@
 {
- "timestamp": "2026-12-21T05:55:02Z",
- "uae_time": "2026-12-21 09:55",
+ "timestamp": "2026-12-21T06:10:02Z",
+ "uae_time": "2026-12-21 10:10",
  "exchange": "ADX",
  "source": "tradingview scanner (may be delayed)",
- "count": 118,
+ "count": 116,
  "data": [
   {
    "symbol": "ADX:2POINTZERO",
@@ -834,24 +834,6 @@
    "sector": "Finance"
   },
   {
-   "symbol": "ADX:FBI",
-   "name": "FBI",
-   "description": "Fujairah Building Industries P.S.C",
-   "close": 3.62,
-   "change": 14.920634920634926,
-   "change_abs": 0.4700000000000002,
-   "open": 3.62,
-   "high": 3.62,
-   "low": 3.62,
-   "volume": 1066,
-   "RSI": 67.62468468756715,
-   "SMA20": 3.0974999999999997,
-   "SMA50": 3.0356,
-   "EMA200": 2.5012814899705647,
-   "market_cap_basic": 492274745,
-   "sector": "Non-Energy Minerals"
-  },
-  {
    "symbol": "ADX:FCI",
    "name": "FCI",
    "description": "Fujairah Cement Industries",
@@ -1297,24 +1279,6 @@
    "RSI": 43.21128419162436,
    "SMA20": null,
    "SMA50": null,
-   "EMA200": null,
-   "market_cap_basic": null,
-   "sector": "Miscellaneous"
-  },
-  {
-   "symbol": "ADX:KRBN",
-   "name": "KRBN",
-   "description": "KraneShares Global Carbon Strategy ETF",
-   "close": 121.8,
-   "change": 0.9113504556752231,
-   "change_abs": 1.0999999999999943,
-   "open": 121.5,
-   "high": 121.8,
-   "low": 121.4,
-   "volume": 61,
-   "RSI": 46.784954527796934,
-   "SMA20": 125.61500000000001,
-   "SMA50": 119.28,
    "EMA200": null,
    "market_cap_basic": null,
    "sector": "Miscellaneous"
