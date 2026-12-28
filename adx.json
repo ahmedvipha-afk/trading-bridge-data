@@ -1,9 +1,9 @@
 {
- "timestamp": "2026-12-28T05:55:02Z",
- "uae_time": "2026-12-28 09:55",
+ "timestamp": "2026-12-28T06:10:02Z",
+ "uae_time": "2026-12-28 10:10",
  "exchange": "ADX",
  "source": "tradingview scanner (may be delayed)",
- "count": 117,
+ "count": 116,
  "data": [
   {
    "symbol": "ADX:2POINTZERO",
@@ -580,24 +580,6 @@
    "EMA200": 1.2583957541926585,
    "market_cap_basic": 7287187181,
    "sector": "Health Services"
-  },
-  {
-   "symbol": "ADX:CBI",
-   "name": "CBI",
-   "description": "Commercial Bank International",
-   "close": 0.86,
-   "change": 1.0575793184488846,
-   "change_abs": 0.009000000000000008,
-   "open": 0.86,
-   "high": 0.86,
-   "low": 0.86,
-   "volume": 1143,
-   "RSI": 48.34977050719668,
-   "SMA20": 0.87705,
-   "SMA50": 0.8682000000000001,
-   "EMA200": 0.8728605337131418,
-   "market_cap_basic": 1598392441,
-   "sector": "Finance"
   },
   {
    "symbol": "ADX:CHADX15",
