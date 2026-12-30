@@ -1,9 +1,9 @@
 {
- "timestamp": "2026-12-30T05:55:02Z",
- "uae_time": "2026-12-30 09:55",
+ "timestamp": "2026-12-30T06:10:02Z",
+ "uae_time": "2026-12-30 10:10",
  "exchange": "ADX",
  "source": "tradingview scanner (may be delayed)",
- "count": 117,
+ "count": 116,
  "data": [
   {
    "symbol": "ADX:2POINTZERO",
@@ -1768,24 +1768,6 @@
    "EMA200": 0.9947613923682203,
    "market_cap_basic": 482151354,
    "sector": "Non-Energy Minerals"
-  },
-  {
-   "symbol": "ADX:RAPCO",
-   "name": "RAPCO",
-   "description": "RAPCO Investment PJSC",
-   "close": 2.45,
-   "change": 1.6597510373443998,
-   "change_abs": 0.040000000000000036,
-   "open": 2.45,
-   "high": 2.45,
-   "low": 2.42,
-   "volume": 6007,
-   "RSI": 56.646793775114325,
-   "SMA20": 2.315,
-   "SMA50": 2.2778,
-   "EMA200": 2.1354822940946048,
-   "market_cap_basic": 225244791,
-   "sector": "Process Industries"
   },
   {
    "symbol": "ADX:ROBOTS",
