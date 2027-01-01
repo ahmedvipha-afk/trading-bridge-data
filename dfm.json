@@ -1,6 +1,6 @@
 {
- "timestamp": "2026-12-31T11:25:02Z",
- "uae_time": "2026-12-31 15:25",
+ "timestamp": "2027-01-01T05:55:01Z",
+ "uae_time": "2027-01-01 09:55",
  "exchange": "DFM",
  "source": "tradingview scanner (may be delayed)",
  "count": 64,
@@ -560,7 +560,7 @@
    "SMA20": 0.39155,
    "SMA50": 0.38026000000000004,
    "EMA200": 0.39750236852680126,
-   "market_cap_basic": 113994417.90914106,
+   "market_cap_basic": 113897893.37232399,
    "sector": "Finance"
   },
   {
@@ -686,7 +686,7 @@
    "SMA20": 1.58325,
    "SMA50": 1.5868,
    "EMA200": 1.7954229939770794,
-   "market_cap_basic": 7435686284.84863,
+   "market_cap_basic": 7429390132.9165745,
    "sector": "Finance"
   },
   {
@@ -704,7 +704,7 @@
    "SMA20": 5.95,
    "SMA50": 5.938400000000001,
    "EMA200": 5.517451059307532,
-   "market_cap_basic": 2794109178.2552876,
+   "market_cap_basic": 2791743272.106599,
    "sector": "Finance"
   },
   {
@@ -758,7 +758,7 @@
    "SMA20": 0.9179999999999999,
    "SMA50": 0.9027200000000001,
    "EMA200": 0.8849076210065954,
-   "market_cap_basic": 433134365.4474894,
+   "market_cap_basic": 432767609.82233506,
    "sector": "Finance"
   },
   {
@@ -776,7 +776,7 @@
    "SMA20": 1.733,
    "SMA50": 1.7691,
    "EMA200": 1.7775733119682338,
-   "market_cap_basic": 4397551841.804304,
+   "market_cap_basic": 4393828223.907526,
    "sector": "Transportation"
   },
   {
@@ -830,7 +830,7 @@
    "SMA20": 2.0145,
    "SMA50": 2.1474,
    "EMA200": 2.023170983830123,
-   "market_cap_basic": 413439795.8153393,
+   "market_cap_basic": 413089716.5261532,
    "sector": "Process Industries"
   },
   {
@@ -866,7 +866,7 @@
    "SMA20": 2.1655,
    "SMA50": 2.0928,
    "EMA200": 2.081077214466202,
-   "market_cap_basic": 7053334239.884128,
+   "market_cap_basic": 7053074792.586257,
    "sector": "Finance"
   },
   {
